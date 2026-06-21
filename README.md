@@ -1,0 +1,1 @@
+Reaserch into malicious code, focusing on viruses, with a reaserch based implementation of a virus. This reasearch includes a theretical background, steps of implementation of malicious code and testing it's effectivness aswell as effectivness of different antivirus technologies.
